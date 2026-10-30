@@ -15,3 +15,16 @@
 
 # Xcode
 xcuserdata/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Gate
+.ruff.toml
+.vale/
+
+#
+.scratch/
+
